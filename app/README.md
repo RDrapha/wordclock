@@ -161,6 +161,6 @@ flutter test
 
 ## 🔗 Links
 
-* Main documentation: [README](README.md)
-* Firmware documentation: [firmware README](firmware/README.md)
-* Project documentation: [docs README](docs/README.md)
+* Main documentation: [README](../README.md)
+* Firmware documentation: [firmware README](../firmware/README.md)
+* Project documentation: [docs README](../docs/README.md)

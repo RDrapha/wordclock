@@ -278,6 +278,6 @@ pio check  # Optional
 
 ## 🔗 Links
 
-* Main documentation: [README](README.md)
-* App documentation: [app README](app/README.md)
-* Project documentation: [docs README](docs/README.md)
+* Main documentation: [README](../README.md)
+* App documentation: [app README](../app/README.md)
+* Project documentation: [docs README](../docs/README.md)

@@ -160,9 +160,9 @@ flutter test
 ```
 ## 🔗 Verweise
 
-* Hauptdokumentation: [README_DE](README_DE.md)
-* Firmware-Dokumentation: [Firmware README_DE](firmware/README_DE.md)
-* Projektdokumentation: [Docs README_DE](docs/README_DE.md)
+* Hauptdokumentation: [README_DE](../README_DE.md)
+* Firmware-Dokumentation: [Firmware README_DE](../firmware/README_DE.md)
+* Projektdokumentation: [Docs README_DE](../docs/README_DE.md)
 
 
 

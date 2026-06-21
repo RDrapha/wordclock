@@ -54,7 +54,7 @@ verwendet werden.
 
 ## 🔗 Verweise
 
-* Hauptdokumentation: [README_DE](README_DE.md)
-* App-Dokumentation: [App README_DE](app/README_DE.md)
-* Firmware-Dokumentation: [Firmware README_DE](firmware/README_DE.md)
+* Hauptdokumentation: [README_DE](../README_DE.md)
+* App-Dokumentation: [App README_DE](../app/README_DE.md)
+* Firmware-Dokumentation: [Firmware README_DE](../firmware/README_DE.md)
 

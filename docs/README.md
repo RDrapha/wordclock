@@ -54,7 +54,7 @@ The teaser documents (`WordClock_Teaser.pdf` and `.docx`) contain brief project 
 ## 🔗 Links
 
 
-* Main documentation: [README](README.md)
-* App documentation: [app README](app/README.md)
-* Firmware documentation: [firmware README](firmware/README.md)
+* Main documentation: [README](../README.md)
+* App documentation: [app README](../app/README.md)
+* Firmware documentation: [firmware README](../firmware/README.md)
 
