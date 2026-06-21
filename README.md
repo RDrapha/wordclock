@@ -151,9 +151,6 @@ pio run -t upload
 
 ## 📚 Documentation
 
-* Application documentation: `app/README.md`
-* Firmware documentation: `firmware/README.md`
-* Project documentation: `docs/README.md`
-
-
-
+* Application documentation: [app README](app/README.md)
+* Firmware documentation: [firmware README](firmware/README.md)
+* Project documentation: [docs README](docs/README.md)
