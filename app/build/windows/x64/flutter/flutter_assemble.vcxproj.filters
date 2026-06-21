@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\build\windows\x64\CMakeFiles\8c40d4ce8aaf42cf892bb0b402f7f137\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\build\windows\x64\CMakeFiles\93d8f3d029f0fa53267ba582c2de59a1\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{FF008967-38E8-316C-AC59-07B6CA3AA1E7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

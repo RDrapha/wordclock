@@ -1,0 +1,190 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.mywordclock"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="35" />
+10    <!-- Netzwerk-Berechtigungen für HTTP-Kommunikation mit ESP -->
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:3:5-67
+11-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:4:5-79
+12-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:4:22-76
+13
+14    <queries>
+14-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:47:5-52:15
+15        <intent>
+15-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:48:9-51:18
+16            <action android:name="android.intent.action.PROCESS_TEXT" />
+16-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:49:13-72
+16-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:49:21-70
+17
+18            <data android:mimeType="text/plain" />
+18-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:50:13-50
+18-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:50:19-48
+19        </intent>
+20    </queries>
+21
+22    <permission
+22-->[androidx.core:core:1.13.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\8cf478dec41eed746328fa8046755ba2\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+23        android:name="com.example.mywordclock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.13.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\8cf478dec41eed746328fa8046755ba2\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.13.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\8cf478dec41eed746328fa8046755ba2\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.example.mywordclock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.13.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\8cf478dec41eed746328fa8046755ba2\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.13.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\8cf478dec41eed746328fa8046755ba2\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+27
+28    <application
+29        android:name="android.app.Application"
+29-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:8:9-42
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.13.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\8cf478dec41eed746328fa8046755ba2\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+31        android:extractNativeLibs="true"
+32        android:icon="@mipmap/ic_launcher"
+32-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:10:9-43
+33        android:label="WordClock"
+33-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:7:9-34
+34        android:usesCleartextTraffic="true" >
+34-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:9:9-44
+35        <activity
+35-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:12:9-29:20
+36            android:name="com.example.mywordclock.MainActivity"
+36-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:13:13-41
+37            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+37-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:18:13-163
+38            android:exported="true"
+38-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:14:13-36
+39            android:hardwareAccelerated="true"
+39-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:19:13-47
+40            android:launchMode="singleTop"
+40-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:15:13-43
+41            android:taskAffinity=""
+41-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:16:13-36
+42            android:theme="@style/LaunchTheme"
+42-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:17:13-47
+43            android:windowSoftInputMode="adjustResize" >
+43-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:20:13-55
+44            <meta-data
+44-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:21:13-24:17
+45                android:name="io.flutter.embedding.android.NormalTheme"
+45-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:22:15-70
+46                android:resource="@style/NormalTheme" />
+46-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:23:15-52
+47
+48            <intent-filter>
+48-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:25:13-28:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:26:17-68
+49-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:26:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:27:17-76
+51-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:27:27-74
+52            </intent-filter>
+53        </activity>
+54
+55        <meta-data
+55-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:31:9-33:33
+56            android:name="flutterEmbedding"
+56-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:32:13-44
+57            android:value="2" />
+57-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:33:13-30
+58
+59        <!-- NotificationListenerService -->
+60        <service
+60-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:36:9-43:19
+61            android:name="com.example.mywordclock.NotifListenerService"
+61-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:37:13-49
+62            android:exported="true"
+62-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:39:13-36
+63            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+63-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:38:13-87
+64            <intent-filter>
+64-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:40:13-42:29
+65                <action android:name="android.service.notification.NotificationListenerService" />
+65-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:41:17-99
+65-->C:\Users\paulh\Documents\Entwicklungsprojekt_WordClock - 0.8.5\app\android\app\src\main\AndroidManifest.xml:41:25-96
+66            </intent-filter>
+67        </service>
+68
+69        <uses-library
+69-->[androidx.window:window:1.2.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5093ab42d2307deb2d7ac0b7f5718c38\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+70            android:name="androidx.window.extensions"
+70-->[androidx.window:window:1.2.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5093ab42d2307deb2d7ac0b7f5718c38\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+71            android:required="false" />
+71-->[androidx.window:window:1.2.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5093ab42d2307deb2d7ac0b7f5718c38\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+72        <uses-library
+72-->[androidx.window:window:1.2.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5093ab42d2307deb2d7ac0b7f5718c38\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+73            android:name="androidx.window.sidecar"
+73-->[androidx.window:window:1.2.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5093ab42d2307deb2d7ac0b7f5718c38\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+74            android:required="false" />
+74-->[androidx.window:window:1.2.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5093ab42d2307deb2d7ac0b7f5718c38\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+75
+76        <provider
+76-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\e80aa748ff6540407d8dba61c0d945fe\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+77            android:name="androidx.startup.InitializationProvider"
+77-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\e80aa748ff6540407d8dba61c0d945fe\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:25:13-67
+78            android:authorities="com.example.mywordclock.androidx-startup"
+78-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\e80aa748ff6540407d8dba61c0d945fe\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:26:13-68
+79            android:exported="false" >
+79-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\e80aa748ff6540407d8dba61c0d945fe\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:27:13-37
+80            <meta-data
+80-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\e80aa748ff6540407d8dba61c0d945fe\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+81-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\e80aa748ff6540407d8dba61c0d945fe\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+82                android:value="androidx.startup" />
+82-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\paulh\.gradle\caches\8.10.2\transforms\e80aa748ff6540407d8dba61c0d945fe\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+85                android:value="androidx.startup" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+86        </provider>
+87
+88        <receiver
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+89            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+90            android:directBootAware="false"
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+91            android:enabled="true"
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+92            android:exported="true"
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+93            android:permission="android.permission.DUMP" >
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+95                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+98                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+101                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+104                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\paulh\.gradle\caches\8.10.2\transforms\5f7dcf6815bacc3ae7f099ba801348de\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+105            </intent-filter>
+106        </receiver>
+107    </application>
+108
+109</manifest>
