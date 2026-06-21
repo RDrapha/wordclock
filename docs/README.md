@@ -1,21 +1,21 @@
-# Projektdokumentation
+# Project Documentation
 
-Dieser Ordner enthält zusätzliche Dokumentation, Diagramme und Materialien zum WordClock-Projekt.
+This folder contains additional documentation, diagrams, and materials for the WordClock project.
 
-## 📂 Ordnerstruktur
+## 📂 Repository Structure
 
 ```text
 docs/
-├── diagrams/          # Diagramme und Architekturvisualisierungen
-├── other/             # Weitere Materialien (Poster, Teaser, App-Screenshots)
-└── screenshots/       # Screenshots der Anwendung
+├── diagrams/          # Diagrams and architecture visualizations
+├── other/             # Additional materials (poster, teaser, app screenshots)
+└── screenshots/       # Screenshots of the application
 ```
 
-## 📊 Diagramme (diagrams/)
+## 📊 Diagrams (diagrams/)
 
-Der `diagrams/`-Ordner enthält Diagramme zur Dokumentation der Systemarchitektur und -logik:
+The `diagrams/` folder contains diagrams documenting the system architecture and logic:
 
-### Verfügbare Diagramme
+### Available Diagrams
 
 - **wordclock_overview.png** 
 - **wordclock_system_architecture.png**
@@ -23,51 +23,38 @@ Der `diagrams/`-Ordner enthält Diagramme zur Dokumentation der Systemarchitektu
 
 ## 📸 Screenshots (screenshots/)
 
-Der `screenshots/`-Ordner ist für Screenshots der Anwendung vorgesehen.
+The `screenshots/` folder is designated for application screenshots.
 
-## 📝 Verwendung
+## 📝 Usage
 
-### Diagramme
+### Diagrams
 
-Die Diagramme dienen zur:
+The diagrams are used for:
 
-- **Architektur-Dokumentation**: Verständnis der Systemkomponenten und ihrer Beziehungen
-- **Ablauf-Dokumentation**: Visualisierung der Aktivitäten und Prozesse
-- **Anwendungsfall-Dokumentation**: Beschreibung der Use Cases und Akteure
+- **Architecture Documentation**: Understanding system components and their relationships
+- **Process Documentation**: Visualizing activities and workflows
+- **Use Case Documentation**: Describing use cases and actors
 
 ### Poster
 
-Das `poster.png` ist eine visuelle Zusammenfassung des gesamten Projekts und eignet sich für:
+The `poster.png` is a visual summary of the entire project and is suitable for:
 
-- Präsentationen
-- Projektübersichten
-- Dokumentation-Einleitungen
+- Presentations
+- Project overviews
+- Documentation introductions
 
-### Teaser-Dokumente
+### Teaser Documents
 
-Die Teaser-Dokumente (`WordClock_Teaser.pdf` und `.docx`) enthalten kurze Projektbeschreibungen und können für:
+The teaser documents (`WordClock_Teaser.pdf` and `.docx`) contain brief project descriptions and can be used for:
 
-- Marketing-Material
-- Projektvorstellungen
-- Dokumentation-Intro
+- Marketing materials
+- Project presentations
+- Documentation intros
 
-verwendet werden.
-
-## 🛠️ Bearbeitung
+## 🔗 Links
 
 
-### Screenshots hinzufügen
-
-1. Erstelle Screenshots der Anwendung
-2. Speichere sie im `screenshots/`-Ordner
-3. Benenne sie sinnvoll (z.B. `connection_screen.png`, `alarm_screen.png`)
-
-## 🔗 Verweise
-
-- [Haupt-README](../README.md) - Projektübersicht
-- [App-Dokumentation](../app/README.md) - Flutter-App Details
-- [Firmware-Dokumentation](../firmware/README.md) - ESP32-S3-Firmware Details
-
-
-
+* Main documentation: [README](README.md)
+* App documentation: [app README](app/README.md)
+* Firmware documentation: [firmware README](firmware/README.md)
 

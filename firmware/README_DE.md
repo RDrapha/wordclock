@@ -276,6 +276,13 @@ pio check  # Optional
 - Signalstärke überprüfen
 - AP-Modus als Fallback nutzen
 
+## 🔗 Verweise
+
+* Hauptdokumentation: [README_DE](README_DE.md)
+* App-Dokumentation: [App README_DE](app/README_DE.md)
+* Projektdokumentation: [Docs README_DE](docs/README_DE.md)
+
+
 
 
 

@@ -275,3 +275,9 @@ pio check  # Optional
 - Verify your Wi-Fi credentials
 - Check the local signal strength
 - Use the AP mode as a manual fallback option
+
+## 🔗 Links
+
+* Main documentation: [README](README.md)
+* App documentation: [app README](app/README.md)
+* Project documentation: [docs README](docs/README.md)

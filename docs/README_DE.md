@@ -52,21 +52,9 @@ Die Teaser-Dokumente (`WordClock_Teaser.pdf` und `.docx`) enthalten kurze Projek
 
 verwendet werden.
 
-## 🛠️ Bearbeitung
-
-
-### Screenshots hinzufügen
-
-1. Erstelle Screenshots der Anwendung
-2. Speichere sie im `screenshots/`-Ordner
-3. Benenne sie sinnvoll (z.B. `connection_screen.png`, `alarm_screen.png`)
-
 ## 🔗 Verweise
 
-- [Haupt-README](../README.md) - Projektübersicht
-- [App-Dokumentation](../app/README.md) - Flutter-App Details
-- [Firmware-Dokumentation](../firmware/README.md) - ESP32-S3-Firmware Details
-
-
-
+* Hauptdokumentation: [README_DE](README_DE.md)
+* App-Dokumentation: [App README_DE](app/README_DE.md)
+* Firmware-Dokumentation: [Firmware README_DE](firmware/README_DE.md)
 
